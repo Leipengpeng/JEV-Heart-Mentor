@@ -102,7 +102,3 @@ PyTorch 用于评分协议测试；未安装 MLX 或本地 tokenizer 时，相�
 进一步阅读：[架构](docs/architecture.md) · [排障](docs/troubleshooting.md) · [贡献指南](CONTRIBUTING.md) · [隐私说明](docs/privacy.md)
 
 项目处于原型阶段，微信版本与辅助功能行为变化可能影响点击定位。代码采用 [MIT 许可证](LICENSE)。
-
----
-
-作者的其他作品 · 在线照片补光工具 · [打光台（中文）](https://relightdesk.cn/) · [RelightDesk (English)](https://relightdesk.net/)
